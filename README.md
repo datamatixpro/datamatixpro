@@ -4,6 +4,7 @@
 
 <p align="center">
   <a href="https://datamatix.pro/"><b>Website</b></a> &nbsp;·&nbsp;
+  <a href="#new-releases"><b>New Releases</b></a> &nbsp;·&nbsp;
   <a href="#the-9-repository-open-core-stack"><b>Open-Core Stack</b></a> &nbsp;·&nbsp;
   <a href="#reference-architecture"><b>Architecture</b></a> &nbsp;·&nbsp;
   <a href="#commercial-pro-suites-dmx-packs--14-day-fde-sprints"><b>Pro Packs &amp; FDE Sprints</b></a> &nbsp;·&nbsp;
@@ -14,9 +15,17 @@
 
 **The Forward-Deployed AI Engineering & Agentic Infrastructure Lab — zero-dependency production primitives built for teams shipping autonomous systems at scale.**
 
-An AI demo becomes a production system when it stays within budget, remembers the right context, returns valid data, respects human approvals, and leaves a trace engineers can inspect. Datamatix.pro builds each of those capabilities as a focused, self-hostable engine. Adopt one to fix a specific problem, or compose all nine into your agent stack.
+An AI demo becomes a production system when it stays within budget, remembers the right context, returns valid data, respects human approvals, and leaves a trace engineers can inspect. Datamatix.pro builds each of those capabilities as a focused, self-hostable engine. Adopt one to fix a specific problem, or compose several of them into your agent stack.
 
-**9 independent engines · 62 automated tests · No mandatory third-party runtime dependencies · Apache-2.0**
+**12 independent engines · No mandatory third-party runtime dependencies · Apache-2.0 and MIT**
+
+## New Releases
+
+| Repository | Category | Runtime | License | Core problem solved |
+|---|---|---|---|---|
+| [**agent-eval-arena**](https://github.com/datamatixpro/agent-eval-arena) | Evaluation & CI | Python 3.10+ | MIT | Compares baseline and candidate agent runs and flags regressions before release |
+| [**mcp-doctor**](https://github.com/datamatixpro/mcp-doctor) | MCP configuration | Python 3.10+ | MIT | Audits MCP configurations for security issues and excessive tool-definition context |
+| [**agent-cost-graph**](https://github.com/datamatixpro/agent-cost-graph) | AI FinOps | Python 3.10+ | MIT | Maps AI agent architecture and finds wasted tokens with interactive cost graphs |
 
 ## The 9-Repository Open-Core Stack
 

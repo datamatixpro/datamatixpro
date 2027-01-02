@@ -19,9 +19,9 @@
 <text x="52" y="132" fill="#FFFFFF" font-family="'Space Grotesk', 'Inter', Arial, Helvetica, sans-serif" font-size="76" font-weight="700" letter-spacing="-2.5">DATAMATIX<tspan fill="#FC4F00">.</tspan>PRO</text>
 <text x="56" y="177" fill="#CBD5E1" font-family="Arial, Helvetica, sans-serif" font-size="23">Forward-Deployed AI Engineering · Production Agentic Systems</text>
 <g font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="600" text-anchor="middle">
-<rect x="56" y="216" width="170" height="36" rx="18" fill="#FC4F00"/><text x="141" y="239" fill="#09090B">9 Open-Core Engines</text>
+<rect x="56" y="216" width="170" height="36" rx="18" fill="#FC4F00"/><text x="141" y="239" fill="#09090B">12 Open-Core Engines</text>
 <rect x="238" y="216" width="164" height="36" rx="18" fill="#141416" stroke="#3F3F46"/><text x="320" y="239" fill="#F4F4F5">Zero Runtime Deps</text>
-<rect x="414" y="216" width="120" height="36" rx="18" fill="#141416" stroke="#3F3F46"/><text x="474" y="239" fill="#F4F4F5">Apache-2.0</text>
+<rect x="414" y="216" width="120" height="36" rx="18" fill="#141416" stroke="#3F3F46"/><text x="474" y="239" fill="#F4F4F5">Open-Core</text>
 <rect x="546" y="216" width="140" height="36" rx="18" fill="#141416" stroke="#3F3F46"/><text x="616" y="239" fill="#F4F4F5">datamatix.pro</text>
 </g>
 <g transform="translate(910 0)">
